@@ -1,18 +1,19 @@
-# sanity-api
+# sanity API
 
-Sovereign HTTP proxy for **Sanity** · exposes SDK methods over REST.
+> Sovereign wrapper for target · real bindings
 
-## Endpoints
-- `GET /` — metadata + available methods
-- `GET /health` — health check
-- `POST /call/:method` — invoke SDK method with JSON body as params
+## Install
 
-## Env
-`SANITY_API_KEY` required.
-
-## Run
-```bash
-npm install && npm start
+```
+npm install @ai-native-solutions/sanity-api
 ```
 
-MIT · AI-Native Solutions estate.
+## Links
+
+- FallMarket listing: https://sjgant80-hub.github.io/fallmarket/listing.html?id=sanity-api
+- Source: https://github.com/sjgant80-hub/sanity-api
+
+
+## License
+
+MIT · Copyright 2026 AI-Native Solutions · https://ai-nativesolutions.com
